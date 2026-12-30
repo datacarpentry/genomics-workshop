@@ -54,7 +54,7 @@ You will need experience using a bash shell (the default shell on Mac OS and mos
 
 ### How can I prepare to teach this material?
 
-Each lesson has a set of Instructor Notes that provide information about the design of the lesson, commonly encountered problems, and technical tips and tricks. You can access Instructor Notes through the [main lessons page](https://datacarpentry.org/lessons/#genomics-workshop) (linked through the plus icon in the lesson table) or in the "Extras" menu on each individual lesson page. Instructor Notes are written collaboratively by our Instructors, so please contribute your own notes after your workshop!
+Each lesson has a set of Instructor Notes that provide information about the design of the lesson, commonly encountered problems, and technical tips and tricks. You can access Instructor Notes by switching from **Learner View** to **Instructor View** (using the toggle in the upper right of each lesson page) and opening **Instructor Notes** in the top navigation bar, or via the [main lessons page](https://datacarpentry.org/lessons/). Instructor Notes are written collaboratively by our Instructors, so please contribute your own notes after your workshop!
 
 ### When will I have access to an AWS image to practice on?
 
@@ -74,7 +74,7 @@ Nope! The AMI that we use for the standard lessons can also be used to teach the
 
 ### What are common problems that arise during this workshop?
 
-The best place to get information about common problems that arise during workshops is in the Instructor Notes for each lesson. You can access Instructor Notes through the Extras menu in the top navigation bar that appears across the head of each lesson. Instructors are strongly encouraged to contribute back to the Instructor Notes based on their workshop experience. To contribute to the Instructor Notes, click the "Improve this page" menu option in the upper right corner of the Instructor Notes page.
+The best place to get information about common problems that arise during workshops is in the Instructor Notes for each lesson. You can access Instructor Notes by switching to **Instructor View** (using the view toggle in the upper right of each lesson page) and selecting **Instructor Notes** in the top navigation bar. Instructors are strongly encouraged to contribute back to the Instructor Notes based on their workshop experience. Because rendered Instructor Notes pages do not include an "Edit this page" link, follow the **Source** link in the lesson footer to open that lesson's GitHub repository, where you can open an issue or submit a pull request updating `instructors/instructor-notes.md`.
 
 ### Does the AWS image location matter? Do I need to set up an AMI in a different region if my workshop will be held outside of the Eastern US?
 
